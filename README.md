@@ -13,7 +13,7 @@ I design and ship fast, demo-ready web and AI applications that pair **multimoda
 [![BinLens Live Demo](https://raw.githubusercontent.com/Cyber4587/binlens/main/docs/01-hero-pizza-traps.png)](https://binlens.vercel.app)
 
 - **Live App:** [https://binlens.vercel.app](https://binlens.vercel.app)
-- **2-Min Demo Video:** [https://youtu.be/iMAAfOh-X0g](https://youtu.be/iMAAfOh-X0g)
+- **1-Min Launch Film:** [https://youtu.be/jjlNf--Pf7w](https://youtu.be/jjlNf--Pf7w)
 - **Source & Benchmarks:** [Cyber4587/binlens](https://github.com/Cyber4587/binlens) — **100% Detection Recall (13/13)** · **100% Material Accuracy (13/13)** · **`0.34ms`** deterministic rules verifier · **`11/11`** unit tests passing
 
 ---
