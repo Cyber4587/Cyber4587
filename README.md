@@ -16,7 +16,7 @@ I design and ship fast, demo-ready web and AI applications that pair **multimoda
 
 - **Live App:** [https://outagezero.vercel.app](https://outagezero.vercel.app)
 - **Launch Film:** [https://youtu.be/aOPkpcdRLx0](https://youtu.be/aOPkpcdRLx0)
-- **Source & Benchmarks:** [Cyber4587/outagezero](https://github.com/Cyber4587/outagezero) — **100% Root-Cause Accuracy (6/6)** · **100% VM Sandbox Pass Rate (6/6)** · **100% Citation Grounding** · **`9.34ms`** deterministic tools · **`10/10`** unit & security tests passing
+- **Source & Benchmarks:** [Cyber4587/outagezero](https://github.com/Cyber4587/outagezero) — **100% Root-Cause Accuracy (6/6)** · **100% VM Sandbox Pass Rate (6/6)** · **100% Citation Grounding** · **`9.34ms`** deterministic tools · **`12/12`** unit, sandbox & SSRF security tests passing
 
 ---
 
