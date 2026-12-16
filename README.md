@@ -12,8 +12,9 @@ I design and ship fast, demo-ready web and AI applications that pair **multimoda
 
 > Autonomous **4-agent SRE incident commander** streaming over Server-Sent Events (SSE) with deterministic RED log/diff forensics, a hardened **`node:vm` patch-verification sandbox with closed-loop self-healing retries**, and persistent incident memory.
 
-[![OutageZero Mission Control](https://raw.githubusercontent.com/Cyber4587/outagezero/main/docs/01-hero-dag-patch.png)](https://github.com/Cyber4587/outagezero)
+[![OutageZero Mission Control](https://raw.githubusercontent.com/Cyber4587/outagezero/main/docs/01-hero-dag-patch.png)](https://outagezero.vercel.app)
 
+- **Live App:** [https://outagezero.vercel.app](https://outagezero.vercel.app)
 - **Source & Benchmarks:** [Cyber4587/outagezero](https://github.com/Cyber4587/outagezero) — **100% Root-Cause Accuracy (6/6)** · **100% VM Sandbox Pass Rate (6/6)** · **100% Citation Grounding** · **`9.34ms`** deterministic tools · **`8/8`** unit & security tests passing
 
 ---
