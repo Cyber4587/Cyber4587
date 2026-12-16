@@ -6,7 +6,19 @@ I design and ship fast, demo-ready web and AI applications that pair **multimoda
 
 ---
 
-## Featured Build: [BinLens](https://github.com/Cyber4587/binlens) *(Arbiter Hacks V1 · Rethinking Waste)*
+## Featured Builds
+
+### 1. [OutageZero](https://github.com/Cyber4587/outagezero) *(Zyrelyx Global AI Hackathon)*
+
+> Autonomous **4-agent SRE incident commander** streaming over Server-Sent Events (SSE) with deterministic RED log/diff forensics, a hardened **`node:vm` patch-verification sandbox with closed-loop self-healing retries**, and persistent incident memory.
+
+[![OutageZero Mission Control](https://raw.githubusercontent.com/Cyber4587/outagezero/main/docs/01-hero-dag-patch.png)](https://github.com/Cyber4587/outagezero)
+
+- **Source & Benchmarks:** [Cyber4587/outagezero](https://github.com/Cyber4587/outagezero) — **100% Root-Cause Accuracy (6/6)** · **100% VM Sandbox Pass Rate (6/6)** · **100% Citation Grounding** · **`9.34ms`** deterministic tools · **`8/8`** unit & security tests passing
+
+---
+
+### 2. [BinLens](https://github.com/Cyber4587/binlens) *(Arbiter Hacks V1 · Rethinking Waste)*
 
 > Contamination-proof recycling vision pairing **Gemini 3.1 Flash Lite** spatial detection with a **6-city (+ Custom City) deterministic municipal rules engine** — stopping wishcycling before waste hits the bin.
 
